@@ -1,4 +1,4 @@
-public class MainActivity extends AppCompatActivity implements InstagramListener, View.OnClickListener {
+  public class MainActivity extends AppCompatActivity implements InstagramListener, View.OnClickListener {
 
     InstagramSession mSession;
     
@@ -33,4 +33,4 @@ public class MainActivity extends AppCompatActivity implements InstagramListener
             }
         });
     }
-}`
+  }
